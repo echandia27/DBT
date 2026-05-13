@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    database: echandiaejercicio
+    schema: raw
+    description: "Datos crudos importados de Kaggle sin modificar"
+    
+    tables:
+      - name: raw_orders
+        description: "Órdenes de compra"
+      - name: raw_order_items
+        description: "Items dentro de cada orden"
+      - name: raw_customers
+        description: "Datos de clientes"
+      - name: raw_products
+        description: "Catálogo de productos"

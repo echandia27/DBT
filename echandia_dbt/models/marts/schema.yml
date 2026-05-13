@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: ventas_por_cliente
+    description: "Métricas de ventas agrupadas por cliente"
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+      - name: ingreso_total
+        tests:
+          - not_null
+          
+  - name: ventas_por_producto
+    description: "Métricas de ventas por producto individual"
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+          
+  - name: ventas_por_categoria
+    description: "Métricas de ventas agrupadas por categoría de producto"
+    columns:
+      - name: product_category_name
+        tests:
+          - not_null
